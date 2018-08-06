@@ -1,4 +1,5 @@
 Welcome to the https://github.com/Cristie/amphtml[amphtml] Wiki.
 
+AMP Disabled.
 
 Copyright(c) Christine Sindelar. All Rights Reserved.
